@@ -2,9 +2,9 @@
 // @name         YouTube Shorts Quality Switcher
 // @name:ru      Качество YouTube Shorts
 // @namespace    local-development
-// @version      0.3.3
+// @version      0.3.4
 // @description  Выбор качества в плеере YouTube Shorts
-// @match        https://www.youtube.com/*
+// @match        https://www.youtube.com/shorts/*
 // @grant        none
 // @noframes
 // @run-at       document-idle
@@ -119,7 +119,7 @@
                 }
             }
         }
-        const trigger = player.closest('ytd-reel-video-renderer')?.querySelector('#menu-button');
+        const trigger = player.closest('#player-container')?.querySelector('#menu-button');
         const dropdown = trigger && [...document.querySelectorAll('ytd-popup-container tp-yt-iron-dropdown')]
             .find(node => node.opened && trigger.contains(node.positionTarget));
         const list = dropdown?.querySelector('yt-list-view-model[role="menu"]');
