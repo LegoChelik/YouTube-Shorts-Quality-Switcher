@@ -8,8 +8,8 @@
 // @grant        none
 // @noframes
 // @run-at       document-idle
-// @downloadURL  https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/edit/main/script.user.js
-// @updateURL    https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/edit/main/script.user.js
+// @downloadURL  https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/raw/refs/heads/main/script.user.js
+// @updateURL    https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/raw/refs/heads/main/script.user.js
 // ==/UserScript==
 
 (() => {
