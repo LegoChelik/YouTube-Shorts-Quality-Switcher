@@ -2,12 +2,14 @@
 // @name         YouTube Shorts Quality Switcher
 // @name:ru      Качество YouTube Shorts
 // @namespace    local-development
-// @version      0.3.5
+// @version      0.3.6
 // @description  Выбор качества в плеере YouTube Shorts
 // @match        https://www.youtube.com/*
 // @grant        none
 // @noframes
 // @run-at       document-idle
+// @downloadURL  https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/edit/main/script.user.js
+// @updateURL    https://github.com/LegoChelik/YouTube-Shorts-Quality-Switcher/edit/main/script.user.js
 // ==/UserScript==
 
 (() => {
@@ -119,9 +121,9 @@
                 }
             }
         }
-        const trigger = player.closest('#player-container')?.querySelector('#menu-button');
-        const dropdown = trigger && [...document.querySelectorAll('ytd-popup-container tp-yt-iron-dropdown')]
-            .find(node => node.opened && trigger.contains(node.positionTarget));
+        const controls = player.closest('#player-container')?.querySelector('ytd-shorts-player-controls #right-controls');
+        const dropdown = controls && [...document.querySelectorAll('ytd-popup-container tp-yt-iron-dropdown')]
+            .find(node => node.opened && controls.contains(node.positionTarget));
         const list = dropdown?.querySelector('yt-list-view-model[role="menu"]');
         // The root actions menu has a playback speed row with a trailing value.
         const speedRow = list?.querySelector('button[role="menuitem"] ~ .ytListItemViewModelTrailingSelectionText')
